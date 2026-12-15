@@ -3,7 +3,7 @@
 - Shop: New Chandra Medical (न्यू चन्द्रा मेडिकल), Main Road, Phusro (near old BDO office)
 - Built for: Manoj (Owner, New Chandra Medical)
 - Fieldwork & Audit Date: 14 December 2026
-- Demo Video (3-min walkthrough): `https://drive.google.com/file/d/17xbr4ZYTcL_44vwyqzcZbpegX7KWjfJ-/view?usp=drivesdk`
+- Demo Video (3-min walkthrough): https://drive.google.com/file/d/17xbr4ZYTcL_44vwyqzcZbpegX7KWjfJ-/view?usp=drivesdk
 
 ## What this solves
 
